@@ -2,4 +2,5 @@ Welcome to the Nuvalence_assessment_esteban_lemus wiki!
 
 here you will find documentation related to the development of Rectangles
 
-1. 
+1. [Design](https://github.com/arkanlems/Nuvalence_assessment_esteban_lemus/wiki/Rectangles-design)
+2. [Tools](https://github.com/arkanlems/Nuvalence_assessment_esteban_lemus/wiki/tools)

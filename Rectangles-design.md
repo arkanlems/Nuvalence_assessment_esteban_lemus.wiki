@@ -29,7 +29,9 @@ with the definitions we mentioned above, it is essential to note that for the re
 
 ![RectangleEntity drawio](https://github.com/arkanlems/Nuvalence_assessment_esteban_lemus/assets/26074775/1539b326-0793-4646-8ac0-73c36fcec14d)
 
-for the entity, a point was added as property following the convention of the first image above on the definition, each is a Point class and contains the coordinates of the corners
+for the entity, A, B, C, and D points were added as properties following the convention of the first image above on the definition, each is a Point class and contains the coordinates of the corners
+
+Height and width were added to have easy accessibility to the values 
 
 the constructor has a particularity and is that only accepts two points and with the help of the other two auxiliary functions "calculateCBpoints" and "calculateHeigthWidth" will construct the whole object 
 

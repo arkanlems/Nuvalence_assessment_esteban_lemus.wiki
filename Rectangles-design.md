@@ -77,4 +77,28 @@ one height side cross with one with side and reverse
 ![image](https://github.com/arkanlems/Nuvalence_assessment_esteban_lemus/assets/26074775/b62ef757-7519-46d3-92ef-c64e343f6272)
 ![image](https://github.com/arkanlems/Nuvalence_assessment_esteban_lemus/assets/26074775/03d24976-51d9-4fda-96ee-061c19e15649)
 
+for the intersection functionality, we will support the number of intersections between the sides of each rectangle
+
+## Containment
+here is the definition and the approach to contentment and non containment 
+
+### Case 1
+
+full containment of one rectangle inside another
+
+![image](https://github.com/arkanlems/Nuvalence_assessment_esteban_lemus/assets/26074775/dee0b142-70a1-45de-b1d0-fe3de799714d)
+
+### Case 2
+
+no containment or intersection (no containment)
+
+![image](https://github.com/arkanlems/Nuvalence_assessment_esteban_lemus/assets/26074775/d48a848c-b9f5-4b69-b843-7e5ea0fd6a31)
+![image](https://github.com/arkanlems/Nuvalence_assessment_esteban_lemus/assets/26074775/53e42d9f-3182-4a55-8b44-33fec5478a16)
+
+
+
+
+
+
+
 

@@ -46,3 +46,32 @@ this is an abstract class that has 3 public functions, one for each operation:
 3. itsAdjacency
 
 ## itsIntersection
+
+here are the cases of the intersection or not an intersection
+
+### Case 1: No intersection
+
+![image](https://github.com/arkanlems/Nuvalence_assessment_esteban_lemus/assets/26074775/696928fb-42ec-4646-8b35-bc18f5d22a32)
+![image](https://github.com/arkanlems/Nuvalence_assessment_esteban_lemus/assets/26074775/049c406f-53ed-4caf-a169-741c5f9a3ad9)
+
+none of the sides of both rectangles are crossed
+
+### Case 2: Complete intersection
+
+one rectangle split the other rectangle 
+![image](https://github.com/arkanlems/Nuvalence_assessment_esteban_lemus/assets/26074775/6cddcd57-4037-445c-9b1f-960ed35db0cb)
+![image](https://github.com/arkanlems/Nuvalence_assessment_esteban_lemus/assets/26074775/276a66fd-633a-40de-9f45-9b7ac1c3f857)
+
+### Case 3: Partial intersection
+
+two sides of one rectangle cross one side of the other rectangle
+![image](https://github.com/arkanlems/Nuvalence_assessment_esteban_lemus/assets/26074775/02f6fe20-1ff4-4f30-9cca-ecf7eb0d62d1)
+![image](https://github.com/arkanlems/Nuvalence_assessment_esteban_lemus/assets/26074775/f4026a7f-b0d9-45fe-b5c5-1c3a21636a88)
+
+### Case 4: Partial intersection
+
+one height side cross with one with side and reverse
+![image](https://github.com/arkanlems/Nuvalence_assessment_esteban_lemus/assets/26074775/b62ef757-7519-46d3-92ef-c64e343f6272)
+![image](https://github.com/arkanlems/Nuvalence_assessment_esteban_lemus/assets/26074775/03d24976-51d9-4fda-96ee-061c19e15649)
+
+

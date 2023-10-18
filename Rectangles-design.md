@@ -70,7 +70,7 @@ two sides of one rectangle cross one side of the other rectangle
 ![image](https://github.com/arkanlems/Nuvalence_assessment_esteban_lemus/assets/26074775/02f6fe20-1ff4-4f30-9cca-ecf7eb0d62d1)
 ![image](https://github.com/arkanlems/Nuvalence_assessment_esteban_lemus/assets/26074775/f4026a7f-b0d9-45fe-b5c5-1c3a21636a88)
 
-### Case 4: Partial intersection
+### Case 4: Height width intersection
 
 one height side cross with one with side and reverse
 

@@ -37,4 +37,12 @@ the constructor has a particularity and is that only accepts two points and with
 
 Getters and Setters weren't added on the diagram, the class will have getters for all properties but no setters since set is not needed for initial implementation
 
+# Rectangle Operator
+## Definition
+this is an abstract class that has 3 public functions, one for each operation:
 
+1. itsIntersection
+2. itsContainment
+3. itsAdjacency
+
+## itsIntersection

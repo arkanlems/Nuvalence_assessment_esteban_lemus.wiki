@@ -80,20 +80,51 @@ one height side cross with one with side and reverse
 for the intersection functionality, we will support the number of intersections between the sides of each rectangle
 
 ## Containment
-here is the definition and the approach to contentment and non containment 
+here is the definition and the approach to contentment and non-containment 
 
-### Case 1
+### Case 1: Containment
 
 full containment of one rectangle inside another
 
 ![image](https://github.com/arkanlems/Nuvalence_assessment_esteban_lemus/assets/26074775/dee0b142-70a1-45de-b1d0-fe3de799714d)
 
-### Case 2
+### Case 2: No Containment
 
 no containment or intersection (no containment)
 
 ![image](https://github.com/arkanlems/Nuvalence_assessment_esteban_lemus/assets/26074775/d48a848c-b9f5-4b69-b843-7e5ea0fd6a31)
 ![image](https://github.com/arkanlems/Nuvalence_assessment_esteban_lemus/assets/26074775/53e42d9f-3182-4a55-8b44-33fec5478a16)
+
+## Adjencency
+
+this functionality will tell us if the rectangles are adjacent 
+
+### Case 1: Sub-line
+
+one of each side of the rectangle is adjacent but one of the sides is shorter and is between the size of the other rectangle
+
+![image](https://github.com/arkanlems/Nuvalence_assessment_esteban_lemus/assets/26074775/9d282084-5bac-41fa-8c15-68fdb7ea7014)
+
+ 
+### Case 2: Proper
+
+one of each side of the rectangle is adjacent and are exact same size on that side
+
+![image](https://github.com/arkanlems/Nuvalence_assessment_esteban_lemus/assets/26074775/d3972ebb-65ab-475c-b682-07422be2d1bc)
+
+
+### Case 3: Partial
+
+one of each side of the rectangle is adjacent but the sides don't share the whole surface 
+
+![image](https://github.com/arkanlems/Nuvalence_assessment_esteban_lemus/assets/26074775/a7eb75e6-c88b-43f7-ac17-2cbf2a0b96e9)
+
+
+### Case 4: Nonadjencent
+
+there are no sides adjacent 
+
+![image](https://github.com/arkanlems/Nuvalence_assessment_esteban_lemus/assets/26074775/6b5f202d-cd18-461d-9f77-7d3dc4556ea0)
 
 
 
